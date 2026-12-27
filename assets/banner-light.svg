@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Amgoth Vinod — Computer Science &amp; Engineering, Lovely Professional University">
+  <title>Amgoth Vinod</title>
+  <rect x="0.5" y="0.5" width="1199" height="219" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="56" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#57606a" letter-spacing="1.4">SOFTWARE ENGINEERING  ·  COMPUTER VISION</text>
+  <text x="56" y="130" font-family="system-ui, -apple-system, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="48" font-weight="600" fill="#1f2328" letter-spacing="-1.2">Amgoth Vinod</text>
+  <text x="56" y="168" font-family="system-ui, -apple-system, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#57606a">B.Tech Computer Science &amp; Engineering · Lovely Professional University · Phagwara, India</text>
+  <line x1="56" y1="194" x2="1144" y2="194" stroke="#d8dee4" stroke-width="1"/>
+  <circle cx="1132" cy="70" r="4" fill="#1a7f37"/>
+  <text x="1118" y="74" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500" fill="#57606a">Open to internships</text>
+</svg>
